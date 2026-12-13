@@ -1,0 +1,58 @@
+{
+  "gatewayMode": "live",
+  "provider": "tuma",
+  "allowUnidentifiedDevices": false,
+  "daraja": {
+    "environment": "production",
+    "consumerKey": "",
+    "consumerSecret": "",
+    "businessShortCode": "",
+    "passkey": "",
+    "transactionType": "CustomerPayBillOnline",
+    "callbackUrl": "",
+    "callbackToken": "",
+    "accountReference": "AirPulseHotspot"
+  },
+  "tuma": {
+    "email": "",
+    "apiKey": "",
+    "merchantId": "",
+    "endpoint": "https://api.tuma.co.ke",
+    "environment": "production",
+    "callbackUrl": "",
+    "account": ""
+  },
+  "settlement": {
+    "bankName": "",
+    "accountNumber": "",
+    "accountName": "",
+    "bankCode": "",
+    "autoSettle": true
+  },
+  "router": {
+    "host": "192.168.88.1",
+    "restPort": 80,
+    "useHttps": false,
+    "verifyTls": false,
+    "username": "admin",
+    "password": "",
+    "hotspotServer": "hotspot1",
+    "grantMode": "user",
+    "syncMode": "pull",
+    "pullToken": "",
+    "apiPort": 8728
+  },
+  "server": {
+    "publicBaseUrl": "",
+    "adminToken": "",
+    "corsOrigin": "*"
+  },
+  "defaultRouter": {
+    "host": "192.168.88.1",
+    "port": 8728,
+    "httpPort": 80,
+    "username": "admin",
+    "password": "",
+    "hotspotServer": "hotspot1"
+  }
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "mac": "",
+    "ip": "",
+    "phone": "+254751487230",
+    "plan": "3 Hours Pass",
+    "planId": "plan-3h",
+    "durationSeconds": 10800,
+    "startTime": 1797151487669,
+    "expiresAt": 1797162287669,
+    "gateway": "192.168.88.1",
+    "status": "active",
+    "paymentRef": "AP41005367",
+    "voucherPin": "AP-H9H8X",
+    "username": "AP-H9H8X",
+    "dataUsedMb": "0.0",
+    "deviceAuthorized": false,
+    "routerSync": {
+      "ok": false,
+      "skipped": true,
+      "error": "No device MAC address was supplied by the portal"
+    }
+  },
+  {
+    "mac": "12:34:56:78:9A:BC",
+    "ip": "192.168.88.99",
+    "phone": "Direct Connect",
+    "plan": "3 Hours Pass",
+    "durationSeconds": 10800,
+    "startTime": 1795526128969,
+    "expiresAt": 1795536928969,
+    "gateway": "192.168.88.1",
+    "status": "expired",
+    "voucherPin": "AP-TEST1",
+    "paymentRef": "AP-CON-303116",
+    "dataUsedMb": "0.0",
+    "expiredAt": "2026-12-13T08:26:56.020Z",
+    "revokeSync": {
+      "ok": false,
+      "steps": [
+        {
+          "step": "remove-user",
+          "ok": false,
+          "removed": 0,
+          "error": "Request timed out"
+        },
+        {
+          "step": "remove-user-by-mac",
+          "ok": false,
+          "removed": 0,
+          "error": "Request timed out"
+        },
+        {
+          "step": "remove-bindings",
+          "ok": true,
+          "removed": 0
+        },
+        {
+          "step": "kick-active",
+          "ok": true,
+          "kicked": 0
+        }
+      ]
+    }
+  },
+  {
+    "mac": "BC:D0:74:12:34:56",
+    "ip": "192.168.88.55",
+    "phone": "254712345678",
+    "plan": "3 Hours Pass",
+    "durationSeconds": 10800,
+    "startTime": 1795526126437,
+    "expiresAt": 1795536926437,
+    "gateway": "192.168.88.1",
+    "status": "expired",
+    "paymentRef": "NLYVBSCH72",
+    "voucherPin": "AP-TJ5YD",
+    "dataUsedMb": "8.3",
+    "expiredAt": "2026-12-13T08:27:17.427Z"
+  }
+]

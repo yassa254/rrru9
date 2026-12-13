@@ -1,0 +1,65 @@
+# Render Blueprint for the AirPulse hotspot payment backend.
+# Deploy: push this repo to GitHub -> Render -> New -> Blueprint -> select repo.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: airpulse-hotspot
+    runtime: node
+    plan: starter # free instances sleep and can miss Tuma callbacks
+    region: frankfurt # nearest region to Kenya among Render regions
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    disk:
+      name: airpulse-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: PAYMENT_PROVIDER
+        value: tuma
+      - key: GATEWAY_MODE
+        value: live
+      - key: TUMA_ENDPOINT
+        value: https://api.tuma.co.ke
+      - key: TUMA_ENVIRONMENT
+        value: production
+      - key: ROUTER_REST_PORT
+        value: "80"
+      - key: ROUTER_USE_HTTPS
+        value: "false"
+      - key: ROUTER_VERIFY_TLS
+        value: "false"
+      - key: ROUTER_GRANT_MODE
+        value: user
+      - key: ROUTER_SYNC_MODE
+        value: pull
+      - key: ALLOW_UNIDENTIFIED_DEVICES
+        value: "false"
+      - key: CORS_ORIGIN
+        value: "*"
+      # Secrets: prompted once in the Render dashboard, never stored in git.
+      - key: TUMA_EMAIL
+        sync: false
+      - key: TUMA_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: ROUTER_HOST
+        sync: false
+      - key: ROUTER_USERNAME
+        sync: false
+      - key: ROUTER_PASSWORD
+        sync: false
+      - key: ROUTER_PULL_TOKEN
+        sync: false
+      - key: SETTLEMENT_BANK_NAME
+        sync: false
+      - key: SETTLEMENT_ACCOUNT_NUMBER
+        sync: false
+      - key: SETTLEMENT_ACCOUNT_NAME
+        sync: false
